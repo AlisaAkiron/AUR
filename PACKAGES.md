@@ -9,7 +9,7 @@
 <tbody>
 <tr>
 <td><a href="ghdiff-cli/">ghdiff-cli</a></td>
-<td><code>0.1.0.r188.gd2f4029-1</code></td>
+<td><code>0.1.0.r190.g7220945-1</code></td>
 <td>Read a local git diff in the ghdiff review surface</td>
 <td>any</td>
 <td><a href="https://github.com/GalvinGao/ghdiff">https://github.com/GalvinGao/ghdiff</a></td>
