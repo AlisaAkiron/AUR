@@ -39,21 +39,5 @@
 <td><a href="https://gitlab.gnome.org/World/gnome-raw-thumbnailer/">https://gitlab.gnome.org/World/gnome-raw-thumbnailer/</a></td>
 <td>Modified from <a href="https://aur.archlinux.org/packages/raw-thumbnailer">AUR</a>, see <a href="raw-thumbnailer/README.md">changes</a></td>
 </tr>
-<tr>
-<td><a href="skills-manager-appimage-bin/">skills-manager-appimage-bin</a></td>
-<td><code>1.43.3-1</code></td>
-<td>A lightweight desktop app to manage, sync, and organize AI agent skills across coding tools (AppImage)</td>
-<td>x86_64, aarch64</td>
-<td><a href="https://skillsmanager.dev">https://skillsmanager.dev</a></td>
-<td>Own</td>
-</tr>
-<tr>
-<td><a href="skills-manager-cli-bin/">skills-manager-cli-bin</a></td>
-<td><code>1.43.3-1</code></td>
-<td>Command-line interface for Skills Manager, to manage AI agent skills across coding tools</td>
-<td>x86_64, aarch64</td>
-<td><a href="https://github.com/xingkongliang/skills-manager">https://github.com/xingkongliang/skills-manager</a></td>
-<td>Own</td>
-</tr>
 </tbody>
 </table>

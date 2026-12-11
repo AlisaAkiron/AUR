@@ -34,15 +34,3 @@ source = "gitlab"
 host = "gitlab.gnome.org"
 gitlab = "World/gnome-raw-thumbnailer"
 use_max_tag = true
-
-[skills-manager-appimage-bin]
-source = "github"
-github = "xingkongliang/skills-manager"
-use_latest_release = true
-prefix = "v"
-
-[skills-manager-cli-bin]
-source = "github"
-github = "xingkongliang/skills-manager"
-use_latest_release = true
-prefix = "v"
