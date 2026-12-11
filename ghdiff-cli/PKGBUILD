@@ -2,8 +2,8 @@
 
 pkgname=ghdiff-cli
 _pkgname=ghdiff
-pkgver=0.1.0.r188.gd2f4029
-_commit=d2f402961ebac5ba018a2ffba5926ab2307510a2
+pkgver=0.1.0.r190.g7220945
+_commit=7220945bcfd03bfd7c7ecd6fbceeb891706b98a2
 pkgrel=1
 pkgdesc="Read a local git diff in the ghdiff review surface"
 arch=('any')
@@ -15,7 +15,7 @@ optdepends=('xdg-utils: open the review in a browser')
 makedepends=('pnpm')
 options=('!strip' '!debug')
 source=("$_pkgname-$_commit.tar.gz::$url/archive/$_commit.tar.gz")
-sha256sums=('bdd0c44f022bfddf6f41204b20a4efda4641c3bad875d5ece9f29e0c58044e8e')
+sha256sums=('dcd81a252fec4601af9a96d9c88bc01db1757b81cb7048167647d879688ebcc3')
 
 prepare() {
   cd "$_pkgname-$_commit"
