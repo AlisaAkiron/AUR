@@ -1,6 +1,6 @@
 pkgbase = ghdiff-cli
 	pkgdesc = Read a local git diff in the ghdiff review surface
-	pkgver = 0.1.0.r190.g7220945
+	pkgver = 0.1.0.r191.g7bd15dc
 	pkgrel = 1
 	url = https://github.com/GalvinGao/ghdiff
 	arch = any
@@ -11,7 +11,7 @@ pkgbase = ghdiff-cli
 	optdepends = xdg-utils: open the review in a browser
 	options = !strip
 	options = !debug
-	source = ghdiff-7220945bcfd03bfd7c7ecd6fbceeb891706b98a2.tar.gz::https://github.com/GalvinGao/ghdiff/archive/7220945bcfd03bfd7c7ecd6fbceeb891706b98a2.tar.gz
-	sha256sums = dcd81a252fec4601af9a96d9c88bc01db1757b81cb7048167647d879688ebcc3
+	source = ghdiff-7bd15dc7ed910a7890d7f45fb522bb91f48e6999.tar.gz::https://github.com/GalvinGao/ghdiff/archive/7bd15dc7ed910a7890d7f45fb522bb91f48e6999.tar.gz
+	sha256sums = adcc30a7101041b5bed4af68b1e99e540565ff0d71af1c3ada89eb1114e8a535
 
 pkgname = ghdiff-cli
