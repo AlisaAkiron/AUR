@@ -2,7 +2,7 @@
 pkgname=godot-launcher-bin
 _pkgname='Godot Launcher'
 _debname=org.godotlauncher.launcher
-pkgver=1.14.0
+pkgver=1.14.1
 _electronversion=43
 pkgrel=1
 pkgdesc="A streamlined, open-source tool designed to simplify and accelerate your Godot game development workflow."
@@ -20,6 +20,7 @@ depends=(
 )
 makedepends=(
   'asar'
+  'rpm-tools'
 )
 source=(
   "LICENSE-${pkgver}.txt::https://raw.githubusercontent.com/godotlauncher/launcher/v${pkgver}/LICENSE.txt"
@@ -27,10 +28,11 @@ source=(
 )
 source_aarch64=("${pkgname%-bin}-${pkgver}-aarch64.rpm::${_ghurl}/releases/download/v${pkgver}/${_pkgname// /_}-${pkgver}-linux_aarch64.rpm")
 source_x86_64=("${pkgname%-bin}-${pkgver}-x86_64.rpm::${_ghurl}/releases/download/v${pkgver}/${_pkgname// /_}-${pkgver}-linux_x86_64.rpm")
+noextract=('*.rpm')
 sha256sums=('982e513d86e81b53d35a4c757a54ce36c7b77752feeaac2dfaab3ddd0c86d7b1'
             'dfcd6603d29c7b8d88e019b517a2e5c1a7b5ab905a0961a8b81adfa508b258b8')
-sha256sums_aarch64=('b8eda123bfff828dd0dfce0a600bef9e4fb3a4814184f50642f2805f3217fee8')
-sha256sums_x86_64=('c30babfad32f97c807c30e2db876c9010eff90cd2534a62377ee2b8d7f581933')
+sha256sums_aarch64=('402027424d8457b23123d0b94a3ceae0366b5155c6292f3bfecc0e8f47e1e832')
+sha256sums_x86_64=('e7e2d62f623bc9efc96ae7a6d83a153bea561d303b865cb3b8c4614ec1ebd955')
 _get_app_dir() {
   find "${srcdir}" -type f -name "resources.pak" ! -path "*/node_modules/*" -printf '%h\n' 2>/dev/null |
     while read -r d; do [[ -d "${d}/resources" ]] && {
@@ -50,6 +52,7 @@ _check_electron_version() {
   echo -e "Electron version: \033[1;${c}m$_v$([[ $c -eq 31 ]] && echo " (expected $_electronversion)")\033[0m"
 }
 prepare() {
+  rpm2cpio "${srcdir}/${pkgname%-bin}-${pkgver}-${CARCH}.rpm" | bsdtar -xf - -C "${srcdir}"
   sed -i -e "
         s/@electronversion@/${_electronversion}/g
         s/@appname@/${pkgname%-bin}/g
